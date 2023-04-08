@@ -13,7 +13,7 @@ If you want a shorter Documentation, you may want to read the Documentation on t
 ### How can I get Winfo?
 
 - If you haven't, install Python
-- Make sure if "pip" is added to your Environment Path Variables (If not: COMING SOON)
+- Make sure if "pip" is added to your Environment Path Variables (If not: https://github.com/BLUEAMETHYST-Studios/Winfo/wiki/Add-Environment-Path-Variable-(pip-and-Other-Python-Scripts))
 - When done: Open CMD or Powershell and enter "pip install Winfo"
 
 ### How can I update Winfo?
